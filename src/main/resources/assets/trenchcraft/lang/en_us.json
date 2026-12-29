@@ -1,0 +1,15 @@
+{
+  "itemGroup.trenchcraft.armory": "TrenchCraft · BF1 Armory",
+  "item.trenchcraft.smle_mkiii": "SMLE Mk III Rifle",
+  "item.trenchcraft.mp18_trench": "MP18 Trench SMG",
+  "item.trenchcraft.m1911": "M1911 Pistol",
+  "item.trenchcraft.ammo_303": ".303 British Round",
+  "item.trenchcraft.ammo_9mm": "9mm Parabellum Round",
+  "item.trenchcraft.ammo_45": ".45 ACP Cartridge",
+  "tooltip.trenchcraft.ammo": "Ammo: %s / %s",
+  "tooltip.trenchcraft.damage": "Damage: %s (1.8x Headshot)",
+  "tooltip.trenchcraft.reload_hint": "Right-click Fire · Left-click/V ADS · R Reload",
+  "key.trenchcraft.reload": "Reload Weapon",
+  "key.trenchcraft.ads": "Toggle ADS",
+  "category.trenchcraft": "TrenchCraft · BF1 Firearms"
+}

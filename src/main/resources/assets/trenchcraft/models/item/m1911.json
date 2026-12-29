@@ -1,0 +1,6 @@
+{
+  "parent": "builtin/entity",
+  "textures": {
+    "particle": "trenchcraft:item/m1911_icon"
+  }
+}
