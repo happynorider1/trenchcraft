@@ -1,0 +1,12 @@
+{
+  "itemGroup.trenchcraft.armory": "战壕工艺 · 战地一军火",
+  "item.trenchcraft.smle_mkiii": "SMLE MKIII 恩菲尔德步枪",
+  "item.trenchcraft.mp18_trench": "MP18 战壕冲锋枪",
+  "item.trenchcraft.m1911": "M1911 半自动手枪",
+  "item.trenchcraft.ammo_303": ".303 英制步枪弹",
+  "item.trenchcraft.ammo_9mm": "9mm 帕拉贝鲁姆弹",
+  "item.trenchcraft.ammo_45": ".45 ACP 手枪弹",
+  "tooltip.trenchcraft.ammo": "弹药：%s / %s",
+  "tooltip.trenchcraft.damage": "基础伤害：%s",
+  "tooltip.trenchcraft.reload_hint": "右键射击 · 潜行+右键换弹"
+}
